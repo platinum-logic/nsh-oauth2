@@ -23,14 +23,9 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --all-targets
       - run: cargo test
-
-  ios:
-    name: Clippy (iOS)
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: Swatinem/rust-cache@v2
-      - run: cargo clippy --target aarch64-apple-ios --all-targets
+      # On the Mac this job already has: a second Mac was never free (2026-12-26, three tries).
+      - if: runner.os == 'macOS'
+        run: cargo clippy --target aarch64-apple-ios --all-targets
 
   android:
     name: Clippy (Android)
