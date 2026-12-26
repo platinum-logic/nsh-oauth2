@@ -23,7 +23,7 @@ It works from TSX and from Rust. It is an [nshm](https://longbridge.github.io/ns
 nsh add nsh-oauth2
 ```
 
-nsh-oauth2 0.3 needs NSH 0.9. On NSH 0.8, use nsh-oauth2 0.2; on NSH 0.7, use nsh-oauth2 0.1.
+nsh-oauth2 0.5 needs NSH 0.11. On NSH 0.9, use nsh-oauth2 0.3; on NSH 0.8, use nsh-oauth2 0.2; on NSH 0.7, use nsh-oauth2 0.1.
 
 Then set up your app in `nsh.json`:
 
